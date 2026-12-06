@@ -763,7 +763,7 @@ Bug不一定修，因为很多代码写到一半就开始懒，能跑就不管�
 &lt;&lt;link &quot;准备室&quot; &quot;地图-修道院准备室&quot;&gt;&gt;&lt;&lt;set $minute+=1&gt;&gt;&lt;&lt;set $pray=false&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;link &quot;侧廊&quot; &quot;地图-修道院侧廊&quot;&gt;&gt;&lt;&lt;set $minute+=1&gt;&gt;&lt;&lt;set $pray=false&gt;&gt;&lt;&lt;/link&gt;&gt;
 
-&lt;&lt;link &quot;前廊&quot; &quot;地图-修道院前廊&quot;&gt;&gt;&lt;&lt;set $minute+=1&gt;&gt;&lt;&lt;set $pray=false&gt;&gt;&lt;&lt;/link&gt;&gt;</tw-passagedata><tw-passagedata pid="36" name="地图-修道院准备室" tags="" position="575,1150" size="100,100">&lt;&lt;nobr&gt;&gt;&lt;&lt;if $hour &lt; 11 and !visited(&quot;导入剧情3-主教的介绍3&quot;) and $month is 1 and $day is 1&gt;&gt;
+&lt;&lt;link &quot;前廊&quot; &quot;地图-修道院前廊&quot;&gt;&gt;&lt;&lt;set $minute+=1&gt;&gt;&lt;&lt;set $pray=false&gt;&gt;&lt;&lt;/link&gt;&gt;</tw-passagedata><tw-passagedata pid="36" name="地图-修道院准备室" tags="" position="575,1150" size="100,100">&lt;&lt;nobr&gt;&gt;&lt;&lt;if !visited(&quot;导入剧情3-主教的介绍3&quot;) and $month is 1 and $day is 1&gt;&gt;
   &lt;&lt;goto &quot;导入剧情3-主教的介绍2.1&quot;&gt;&gt;
 &lt;&lt;/if&gt;&gt;&lt;&lt;/nobr&gt;&gt;准备室被设置在了侧廊的尽头，因为它的设置通常是为弥撒和布道仪式做准备，所以也有通往中殿的门。准备室内部放置着许多物品，像是一个小仓库，而且几乎时刻点有熏香。
 &lt;&lt;nobr&gt;&gt;&lt;&lt;if $hour &gt;= 5 and $hour &lt; 20&gt;&gt;
@@ -796,7 +796,7 @@ Bug不一定修，因为很多代码写到一半就开始懒，能跑就不管�
 [[看向床|休息室-床]]
 [[靠近柜子|休息室-储物柜]]
 [[靠近桌子|休息室-桌子]]
-&lt;img src=&quot;img/chuanghu.png&quot; class=&quot;opt-icon&quot;&gt;[[靠近窗边|休息室-窗户]]
+[[靠近窗边|休息室-窗户]]
 [[走向镜子|休息室-镜子]]
 
 &lt;&lt;link &quot;回到侧廊&quot; &quot;地图-修道院侧廊&quot;&gt;&gt;&lt;&lt;set $minute+=1&gt;&gt;&lt;&lt;/link&gt;&gt;</tw-passagedata><tw-passagedata pid="39" name="地图-修道院忏悔室" tags="" position="575,1025" size="100,100">忏悔室的大门紧闭着，门锁上挂了一个木牌，木牌上写着清晰的墨水字：由于修道院内部的特殊原因，忏悔室暂不开放。不知道这个木牌在这里挂了多久。
